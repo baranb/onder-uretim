@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#ffffff"/><g transform="translate(56,20) scale(.78)"><g fill="none" stroke-linecap="round">
+<path d="M256 96 A160 160 0 1 1 112 186" stroke="#2f86d6" stroke-width="30"/>
+<path d="M150 150 A132 132 0 0 1 382 196" stroke="#2f86d6" stroke-width="14" opacity=".75"/>
+</g>
+<path d="M214 160 L364 262 L214 362 Z" fill="#4aa3ec"/>
+<path d="M214 160 L364 262 L262 262 Z" fill="#8cc9f7"/></g><text x="256" y="452" font-family="Arial Rounded MT Bold,Arial,sans-serif" font-weight="700" font-size="58" fill="#163f86" text-anchor="middle" letter-spacing="3">ÜRETİM</text></svg>
